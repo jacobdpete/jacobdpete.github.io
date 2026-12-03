@@ -279,15 +279,15 @@ body[data-slug="index"] .content-meta {
   border-left: 5px solid var(--card-accent);
 }
 
-.wiki-grid li:has(a[href*="Culture"]) { --card-bg: #fdf5f6; --card-accent: #d64045; }
+.wiki-grid li:has(a[href*="Culture"]) { --card-bg: #fff7f8; --card-accent: #f26a74; }
 .wiki-grid li:has(a[href*="Economics"]),
-.wiki-grid li:has(a[href*="Industry"]) { --card-bg: #fcf0f2; --card-accent: #8b0000; }
+.wiki-grid li:has(a[href*="Industry"]) { --card-bg: #f5e6e8; --card-accent: #5c0008; }
 .wiki-grid li:has(a[href*="History"]),
 .wiki-grid li:has(a[href*="Timeline"]) { --card-bg: #fef4eb; --card-accent: #c2410c; }
 .wiki-grid li:has(a[href*="People"]) { --card-bg: #fffce8; --card-accent: #b45309; }
 .wiki-grid li:has(a[href*="Places"]) { --card-bg: #f0fbf4; --card-accent: #15803d; }
 .wiki-grid li:has(a[href*="Politics"]) { --card-bg: #f0f7fb; --card-accent: #2563eb; }
-.wiki-grid li:has(a[href*="States"]) { --card-bg: #ebf0f6; --card-accent: #1e3a8a; }
+.wiki-grid li:has(a[href*="States"]), .wiki-grid li:has(a[href*="World"]) { --card-bg: #ebf0f6; --card-accent: #1e3a8a; }
 
 .wiki-grid li::before { display: none !important; }
 
