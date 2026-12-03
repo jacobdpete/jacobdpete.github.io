@@ -19,6 +19,23 @@ Aesthetic beauty is another core component of Rosen urban development ideology. 
 # History
 ## Pre-Nuclear Crisis Housing
 Due to a variety of colonial influences dating back well over three hundred years, homes in the Rosen Republic looked extremely different based on geography and foreign influence. If one had to apply a single kind of brand to every home in the Republic, most homes were cramped, urbanized, and monotone. Stretching as far back as the [[Rosen Federal Union|Union]], tenements were common even among non-immigrant urban populations. Seeking revitalization, a major platform of reformist groups was housing development, which eventually led to greater verticality and the origins of the suburbs, leading to larger, decentralized, and less integrated cities. 
+# Design and Construction
+Rosen housing is by nature rapidly constructed, so nearly all residential construction is prefabricated in some way. Factories produce designs specified by architects and engineers, which are then fabricated by specialized AI systems, which direct fleets of robotic foremen at steelworks and concrete manufactories. The parts of the building are then shipped directly to the construction site and put together by construction robots, supervised by human architectural teams.
+The process is as follows:
+- A design is created by a team of architects and engineers, known as a Residential Design Team (RDT). The design is typically done by hand or on specialized CAD software. Most RDTs only consist of five or six architects and no more than five engineers. A lead designer, typically someone with competency in a combination of architecture, engineering, or urban development, leads the RDT throughout the design process. This can take up to a year for complex projects, but most residential units, from houses to apartment complexes, only take about three or four months to create.
+- The design, whether physical or digital, is uploaded to the Computer Inventory Planning System (CIPS), an artificial intelligence which determines the quantity of materials, construction time, and logistics for the plan. Most importantly, the CIPS determines how to divide and prefabricate the building. It transfers the manifest and instructions to a Manifest Actualizing System (MAS), a specialized AI designed to direct the accumulation of the necessary materials to the factory floor. This process takes several hours.
+- Robots at the factory floor, after pulling together the materials deemed necessary by the MAS, assemble the prefabricated sections. Via automated forklift, they move them to a truck, which drives the sections, typically on a flatbed, to the building site. Assembly can take as little as 12 hours or a week depending on the complexity of the sections.
+- At the site, more robots assemble the prefabricated sections into the building's final form. Large construction equipment, such as cranes, are human-operated. Once the building is complete, it must be inspected by a representative from the district. Assembly, in this stage, varies in length but is usually the longest part of the process, taking two or three weeks. Robots must complete complex operations and must be programmed by an on-site robot handler, adding time to the process. Inspection only takes a day or two if there are no flaws present. If flaws are present, human builders must check the structure, adding a significant amount of time to the process.
+- Human builders and artists add finishing decorative touches, such as crown moulding, murals or artwork, or integrated furniture. 
+
+All in all, it can take as little as four and a half months to construct a fairly simple building. Most residential buildings take under six months from design to completion.
+# Zoning
+Districts and provincial governments have the final say over zoning in their jurisdictions, and so they often are directly involved in the planning, construction, and maintenance of housing projects. 
+# Mechanics
+## Acquiring a home
+## Ownership
+## Residential governance
+# Homelessness
 
 [^1]: In the Commonwealth's south, where sunlight is either brief or nonexistent in the winter, sunlight minimums are crucial to development and often hinder the rapid growth that characterizes northern urban development patterns.
 

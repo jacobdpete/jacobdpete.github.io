@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"6deea14d1a81e0bb","x":-125,"y":-160,"width":245,"height":190,"type":"text","text":"**The Commonwealth**\nfederal law\nforeign policy\nfederal taxes\neconomic planning\neducational standards\n"},
+		{"id":"9ca68b9b9901f96f","x":-125,"y":60,"width":250,"height":280,"type":"text","text":"**Republics**\nrepublican law\nrepublican taxes\nrepublican economic planning\neducation\nhealthcare\nfederal elections\ntransportation (construction, planning, & funding)"},
+		{"id":"288ea024d6be02f9","x":20,"y":380,"width":250,"height":260,"type":"text","text":"**Municipalities**\ncivil defense\ntransportation (construction, planning, funding, maintenance, and management)\nwaste management\nmunicipal taxation\nzoning (in municipal areas)"},
+		{"id":"35d25c5f1f93ff8e","x":-280,"y":380,"width":250,"height":220,"type":"text","text":"**Provinces**\nzoning\npolicing\ncivil defense\ntransportation (maintenance and management)\nwaste management"},
+		{"id":"b4123a2752d9dd84","x":-280,"y":680,"width":250,"height":140,"type":"text","text":"**Counties**\npolicing\nrestorative justice\nlandscaping"},
+		{"id":"87ca2f77a9423f51","x":20,"y":680,"width":250,"height":240,"type":"text","text":"**Districts**\nzoning (overall)\ntransportation (routing)\npolicing\nrestorative justice\nmunicipal budgeting (minimums)\nlandscaping"}
+	],
+	"edges":[
+		{"id":"315cac919ea7933f","fromNode":"6deea14d1a81e0bb","fromSide":"bottom","toNode":"9ca68b9b9901f96f","toSide":"top"},
+		{"id":"5f7ce406431550ee","fromNode":"9ca68b9b9901f96f","fromSide":"bottom","toNode":"35d25c5f1f93ff8e","toSide":"top"},
+		{"id":"c3c2c511542a0dbf","fromNode":"9ca68b9b9901f96f","fromSide":"bottom","toNode":"288ea024d6be02f9","toSide":"top"},
+		{"id":"f0b171e42f8c5a7a","fromNode":"35d25c5f1f93ff8e","fromSide":"bottom","toNode":"b4123a2752d9dd84","toSide":"top"},
+		{"id":"9161ecb1bad9cf17","fromNode":"288ea024d6be02f9","fromSide":"bottom","toNode":"87ca2f77a9423f51","toSide":"top"}
+	]
+}
