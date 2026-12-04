@@ -54,5 +54,4 @@ export {
   ConditionalRender,
 }
 
-export {
-  CustomTOC, default as MenuBar } from "./MenuBar"
+export { default as MenuBar } from "./MenuBar"
