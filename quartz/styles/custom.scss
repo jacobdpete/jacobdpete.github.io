@@ -910,26 +910,8 @@ html[saved-theme="dark"] .center {
 .avaya-toc-wrapper {
   --toc-accent: var(--secondary);
 }
-.avaya-toc-wrapper[data-category="culture"]    { --toc-accent: #f26a74; }
-.avaya-toc-wrapper[data-category="economics"]  { --toc-accent: #5c0008; }
-.avaya-toc-wrapper[data-category="history"]    { --toc-accent: #c2410c; }
-.avaya-toc-wrapper[data-category="people"]     { --toc-accent: #b45309; }
-.avaya-toc-wrapper[data-category="places"]     { --toc-accent: #15803d; }
-.avaya-toc-wrapper[data-category="politics"]   { --toc-accent: #2563eb; }
-.avaya-toc-wrapper[data-category="world"]      { --toc-accent: #1e3a8a; }
-.avaya-toc-wrapper[data-category="fiction"]    { --toc-accent: #7c3aed; }
-.avaya-toc-wrapper[data-category="commentary"] { --toc-accent: #0d9488; }
 
-[saved-theme="dark"] .avaya-toc-wrapper[data-category="culture"]    { --toc-accent: #ff94a4; }
-[saved-theme="dark"] .avaya-toc-wrapper[data-category="economics"]  { --toc-accent: #d93848; }
-[saved-theme="dark"] .avaya-toc-wrapper[data-category="history"]    { --toc-accent: #fb923c; }
-[saved-theme="dark"] .avaya-toc-wrapper[data-category="people"]     { --toc-accent: #fbbf24; }
-[saved-theme="dark"] .avaya-toc-wrapper[data-category="places"]     { --toc-accent: #4ade80; }
-[saved-theme="dark"] .avaya-toc-wrapper[data-category="politics"]   { --toc-accent: #60a5fa; }
-[saved-theme="dark"] .avaya-toc-wrapper[data-category="world"]      { --toc-accent: #818cf8; }
-[saved-theme="dark"] .avaya-toc-wrapper[data-category="fiction"]    { --toc-accent: #a78bfa; }
-[saved-theme="dark"] .avaya-toc-wrapper[data-category="commentary"] { --toc-accent: #2dd4bf; }
-
+[saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] 
 /* Desktop: Float to the left of the centered card with a subtle 24px gap */
 @media (min-width: 1280px) {
   .avaya-toc-wrapper {
@@ -1118,5 +1100,22 @@ html[saved-theme="dark"] .center {
   }
   [saved-theme="dark"] .avaya-toc-details {
     background-color: #161618 !important;
+  }
+}
+
+
+/* Bind ToC accent and border directly to the main .center card's category theme */
+.avaya-toc-wrapper {
+  --toc-accent: var(--secondary) !important;
+}
+
+@media (min-width: 1280px) {
+  .avaya-toc-details {
+    background-color: var(--light) !important;
+    border: 1px solid color-mix(in srgb, var(--secondary) 28%, var(--lightgray)) !important;
+  }
+  [saved-theme="dark"] .avaya-toc-details {
+    background-color: #161618 !important;
+    border: 1px solid color-mix(in srgb, var(--secondary) 40%, #333333) !important;
   }
 }
