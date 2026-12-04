@@ -289,6 +289,22 @@ body[data-slug="index"] .content-meta {
 .wiki-grid li:has(a[href*="Politics"]) { --card-bg: #f0f7fb; --card-accent: #2563eb; }
 .wiki-grid li:has(a[href*="States"]), .wiki-grid li:has(a[href*="World"]) { --card-bg: #ebf0f6; --card-accent: #1e3a8a; }
 
+
+[saved-theme="dark"] .wiki-grid li:has(a[href*="Culture"]) {
+  --card-accent: #ff94a4;
+  background: color-mix(in srgb, #ff94a4 18%, #221c1e);
+  border-color: color-mix(in srgb, #ff94a4 55%, #333);
+  border-left: 5px solid #ff94a4;
+}
+
+[saved-theme="dark"] .wiki-grid li:has(a[href*="Economics"]),
+[saved-theme="dark"] .wiki-grid li:has(a[href*="Industry"]) {
+  --card-accent: #a61b29;
+  background: #1f0b0e;
+  border-color: #6e1019;
+  border-left: 5px solid #a61b29;
+}
+
 .wiki-grid li::before { display: none !important; }
 
 .wiki-grid li:hover {
