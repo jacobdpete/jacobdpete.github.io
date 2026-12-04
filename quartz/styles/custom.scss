@@ -948,8 +948,7 @@ html[saved-theme="dark"] .center {
     pointer-events: auto;
     background: var(--light);
     border: 1px solid #a0a0a0;
-    border-top: 3px solid var(--toc-accent);
-    border-radius: 8px;
+        border-radius: 8px;
     padding: 0.85rem 1rem;
     max-height: calc(100vh - 4rem);
     overflow-y: auto;
@@ -962,8 +961,7 @@ html[saved-theme="dark"] .center {
   [saved-theme="dark"] .avaya-toc-details {
     background: #161618;
     border-color: #444444;
-    border-top: 3px solid var(--toc-accent);
-  }
+      }
 
   .avaya-toc-summary {
     pointer-events: none;
@@ -1072,4 +1070,42 @@ html[saved-theme="dark"] .center {
   border-left: 2px solid var(--toc-accent);
   background: color-mix(in srgb, var(--toc-accent) 8%, transparent) !important;
   border-radius: 0 4px 4px 0;
+}
+
+
+/* Match ToC card border and surface to the main .center article card */
+@media (min-width: 1280px) {
+  .avaya-toc-details {
+    background: var(--light) !important;
+    border: 1px solid color-mix(in srgb, var(--toc-accent) 45%, #a0a0a0) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+  }
+  [saved-theme="dark"] .avaya-toc-details {
+    background: #161618 !important;
+    border: 1px solid color-mix(in srgb, var(--toc-accent) 45%, #444444) !important;
+    box-shadow: none !important;
+  }
+}
+
+/* Heading hierarchy indentation along the left progress line */
+.avaya-toc-item.depth-0 a {
+  padding-left: 0.75rem !important;
+  font-weight: 500 !important;
+}
+.avaya-toc-item.depth-1 a {
+  padding-left: 1.45rem !important;
+  font-size: 0.84rem !important;
+  opacity: 0.9;
+}
+.avaya-toc-item.depth-2 a {
+  padding-left: 2.15rem !important;
+  font-size: 0.81rem !important;
+  opacity: 0.82;
+}
+.avaya-toc-item.depth-3 a,
+.avaya-toc-item.depth-4 a {
+  padding-left: 2.75rem !important;
+  font-size: 0.79rem !important;
+  opacity: 0.75;
 }

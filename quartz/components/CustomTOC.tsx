@@ -53,7 +53,7 @@ const CustomTOC: QuartzComponent = ({ fileData, displayClass }: QuartzComponentP
         <nav class="avaya-toc-nav">
           <ul class="avaya-toc-list">
             {toc.map((entry) => (
-              <li key={entry.slug} class="avaya-toc-item">
+              <li key={entry.slug} class={`avaya-toc-item depth-${entry.depth}`}>
                 <a href={`#${entry.slug}`} data-for={entry.slug}>
                   {entry.text}
                 </a>
