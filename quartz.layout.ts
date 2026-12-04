@@ -65,6 +65,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.MenuBar(), 
     
     Component.ArticleTitle(),
+    Component.CustomTOC(),
     Component.ContentMeta(),
     Component.TagList(),
     RecentOnly, // Renders your changelog directory BELOW the menu but ABOVE the text

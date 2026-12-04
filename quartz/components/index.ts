@@ -1,3 +1,4 @@
+import CustomTOC from "./CustomTOC"
 import Content from "./pages/Content"
 import TagContent from "./pages/TagContent"
 import FolderContent from "./pages/FolderContent"
@@ -25,6 +26,7 @@ import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 
 export {
+  CustomTOC,
   ArticleTitle,
   Content,
   TagContent,
@@ -52,4 +54,5 @@ export {
   ConditionalRender,
 }
 
-export { default as MenuBar } from "./MenuBar"
+export {
+  CustomTOC, default as MenuBar } from "./MenuBar"

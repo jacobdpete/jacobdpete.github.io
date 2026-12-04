@@ -886,3 +886,190 @@ html[saved-theme="dark"] .center {
   background-color: #161618 !important;
   border-color: color-mix(in srgb, var(--secondary) 32%, #2c2c30) !important;
 }
+
+
+/* --- Custom Floating & Mobile Table of Contents --- */
+
+/* Guarantee the main 800px article card is strictly centered in the viewport */
+.page > #quartz-body {
+  display: block !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+}
+
+.center {
+  position: relative !important;
+  width: 100% !important;
+  max-width: 800px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+}
+
+/* Category Accent Palette for ToC */
+.avaya-toc-wrapper {
+  --toc-accent: var(--secondary);
+}
+.avaya-toc-wrapper[data-category="culture"]    { --toc-accent: #f26a74; }
+.avaya-toc-wrapper[data-category="economics"]  { --toc-accent: #5c0008; }
+.avaya-toc-wrapper[data-category="history"]    { --toc-accent: #c2410c; }
+.avaya-toc-wrapper[data-category="people"]     { --toc-accent: #b45309; }
+.avaya-toc-wrapper[data-category="places"]     { --toc-accent: #15803d; }
+.avaya-toc-wrapper[data-category="politics"]   { --toc-accent: #2563eb; }
+.avaya-toc-wrapper[data-category="world"]      { --toc-accent: #1e3a8a; }
+.avaya-toc-wrapper[data-category="fiction"]    { --toc-accent: #7c3aed; }
+.avaya-toc-wrapper[data-category="commentary"] { --toc-accent: #0d9488; }
+
+[saved-theme="dark"] .avaya-toc-wrapper[data-category="culture"]    { --toc-accent: #ff94a4; }
+[saved-theme="dark"] .avaya-toc-wrapper[data-category="economics"]  { --toc-accent: #d93848; }
+[saved-theme="dark"] .avaya-toc-wrapper[data-category="history"]    { --toc-accent: #fb923c; }
+[saved-theme="dark"] .avaya-toc-wrapper[data-category="people"]     { --toc-accent: #fbbf24; }
+[saved-theme="dark"] .avaya-toc-wrapper[data-category="places"]     { --toc-accent: #4ade80; }
+[saved-theme="dark"] .avaya-toc-wrapper[data-category="politics"]   { --toc-accent: #60a5fa; }
+[saved-theme="dark"] .avaya-toc-wrapper[data-category="world"]      { --toc-accent: #818cf8; }
+[saved-theme="dark"] .avaya-toc-wrapper[data-category="fiction"]    { --toc-accent: #a78bfa; }
+[saved-theme="dark"] .avaya-toc-wrapper[data-category="commentary"] { --toc-accent: #2dd4bf; }
+
+/* Desktop: Float to the left of the centered card with a subtle 24px gap */
+@media (min-width: 1280px) {
+  .avaya-toc-wrapper {
+    position: absolute;
+    left: -244px;
+    top: 0;
+    width: 220px;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  .avaya-toc-details {
+    position: sticky;
+    top: 2rem;
+    pointer-events: auto;
+    background: var(--light);
+    border: 1px solid #a0a0a0;
+    border-top: 3px solid var(--toc-accent);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    max-height: calc(100vh - 4rem);
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+  .avaya-toc-details::-webkit-scrollbar {
+    display: none;
+  }
+
+  [saved-theme="dark"] .avaya-toc-details {
+    background: #161618;
+    border-color: #444444;
+    border-top: 3px solid var(--toc-accent);
+  }
+
+  .avaya-toc-summary {
+    pointer-events: none;
+    cursor: default;
+    list-style: none;
+    margin-bottom: 0.55rem;
+  }
+  .avaya-toc-summary::-webkit-details-marker {
+    display: none;
+  }
+  .avaya-toc-chevron {
+    display: none;
+  }
+}
+
+/* Mobile & Tablet: Inline collapsible dropdown between Title and ContentMeta bar */
+@media (max-width: 1279px) {
+  .avaya-toc-wrapper {
+    margin: 0.4rem 0 0.75rem 0;
+  }
+
+  .avaya-toc-details {
+    background: color-mix(in srgb, var(--toc-accent) 6%, var(--light));
+    border: 1px solid color-mix(in srgb, var(--toc-accent) 35%, #a0a0a0);
+    border-left: 4px solid var(--toc-accent);
+    border-radius: 6px;
+    padding: 0.55rem 0.9rem;
+  }
+
+  [saved-theme="dark"] .avaya-toc-details {
+    background: color-mix(in srgb, var(--toc-accent) 10%, #161618);
+    border-color: color-mix(in srgb, var(--toc-accent) 40%, #444444);
+    border-left: 4px solid var(--toc-accent);
+  }
+
+  .avaya-toc-summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+  }
+  .avaya-toc-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .avaya-toc-chevron {
+    color: var(--toc-accent);
+    transition: transform 0.2s ease;
+  }
+  .avaya-toc-details[open] .avaya-toc-chevron {
+    transform: rotate(180deg);
+  }
+  .avaya-toc-details[open] .avaya-toc-nav {
+    margin-top: 0.6rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid color-mix(in srgb, var(--toc-accent) 20%, transparent);
+  }
+}
+
+/* Shared Typography & Progress Line Styling */
+.avaya-toc-title {
+  font-family: var(--headerFont);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--toc-accent);
+}
+
+.avaya-toc-list {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-left: 2px solid color-mix(in srgb, var(--toc-accent) 22%, transparent);
+}
+
+.avaya-toc-item {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 0.88rem !important;
+  line-height: 1.35 !important;
+}
+
+.avaya-toc-item a {
+  display: block;
+  padding: 0.3rem 0.4rem 0.3rem 0.75rem;
+  margin-left: -2px;
+  border-left: 2px solid transparent;
+  color: var(--darkgray) !important;
+  text-decoration: none !important;
+  font-weight: 400 !important;
+  background: none !important;
+  transition: all 0.15s ease;
+}
+
+.avaya-toc-item a:hover {
+  color: var(--toc-accent) !important;
+  border-left-color: color-mix(in srgb, var(--toc-accent) 55%, transparent);
+}
+
+.avaya-toc-item a.active {
+  color: var(--toc-accent) !important;
+  font-weight: 700 !important;
+  border-left: 2px solid var(--toc-accent);
+  background: color-mix(in srgb, var(--toc-accent) 8%, transparent) !important;
+  border-radius: 0 4px 4px 0;
+}
