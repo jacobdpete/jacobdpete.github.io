@@ -1076,7 +1076,7 @@ html[saved-theme="dark"] .center {
 /* Match ToC card border and surface to the main .center article card */
 @media (min-width: 1280px) {
   .avaya-toc-details {
-    background: var(--light) !important;
+    background-color: #ffffff !important;
     border: 1px solid color-mix(in srgb, var(--toc-accent) 45%, #a0a0a0) !important;
     border-radius: 8px !important;
     box-shadow: none !important;
@@ -1108,4 +1108,15 @@ html[saved-theme="dark"] .center {
   padding-left: 2.75rem !important;
   font-size: 0.79rem !important;
   opacity: 0.75;
+}
+
+
+/* Match ToC card background lightness directly to the main .center card */
+@media (min-width: 1280px) {
+  .avaya-toc-details {
+    background-color: #ffffff !important;
+  }
+  [saved-theme="dark"] .avaya-toc-details {
+    background-color: #161618 !important;
+  }
 }
