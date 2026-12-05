@@ -887,7 +887,6 @@ html[saved-theme="dark"] .center {
   border-color: color-mix(in srgb, var(--secondary) 32%, #2c2c30) !important;
 }
 
-
 /* --- Custom Floating & Mobile Table of Contents --- */
 
 /* Guarantee the main 800px article card is strictly centered in the viewport */
@@ -906,12 +905,11 @@ html[saved-theme="dark"] .center {
   box-sizing: border-box !important;
 }
 
-/* Category Accent Palette for ToC */
+/* Bind ToC accent directly to the page's active category color (--secondary) */
 .avaya-toc-wrapper {
   --toc-accent: var(--secondary);
 }
 
-[saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] [saved-theme="dark"] 
 /* Desktop: Float to the left of the centered card with a subtle 24px gap */
 @media (min-width: 1280px) {
   .avaya-toc-wrapper {
@@ -928,9 +926,10 @@ html[saved-theme="dark"] .center {
     position: sticky;
     top: 2rem;
     pointer-events: auto;
-    background: var(--light);
-    border: 1px solid #a0a0a0;
-        border-radius: 8px;
+    background-color: var(--light) !important;
+    border: 1px solid color-mix(in srgb, var(--secondary) 28%, var(--lightgray)) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
     padding: 0.85rem 1rem;
     max-height: calc(100vh - 4rem);
     overflow-y: auto;
@@ -941,9 +940,10 @@ html[saved-theme="dark"] .center {
   }
 
   [saved-theme="dark"] .avaya-toc-details {
-    background: #161618;
-    border-color: #444444;
-      }
+    background-color: #161618 !important;
+    border: 1px solid color-mix(in srgb, var(--secondary) 40%, #444444) !important;
+    box-shadow: none !important;
+  }
 
   .avaya-toc-summary {
     pointer-events: none;
@@ -975,7 +975,7 @@ html[saved-theme="dark"] .center {
 
   [saved-theme="dark"] .avaya-toc-details {
     background: color-mix(in srgb, var(--toc-accent) 10%, #161618);
-    border-color: color-mix(in srgb, var(--toc-accent) 40%, #444444);
+    border: 1px solid color-mix(in srgb, var(--toc-accent) 40%, #444444);
     border-left: 4px solid var(--toc-accent);
   }
 
@@ -1054,22 +1054,6 @@ html[saved-theme="dark"] .center {
   border-radius: 0 4px 4px 0;
 }
 
-
-/* Match ToC card border and surface to the main .center article card */
-@media (min-width: 1280px) {
-  .avaya-toc-details {
-    background-color: #ffffff !important;
-    border: 1px solid color-mix(in srgb, var(--toc-accent) 45%, #a0a0a0) !important;
-    border-radius: 8px !important;
-    box-shadow: none !important;
-  }
-  [saved-theme="dark"] .avaya-toc-details {
-    background: #161618 !important;
-    border: 1px solid color-mix(in srgb, var(--toc-accent) 45%, #444444) !important;
-    box-shadow: none !important;
-  }
-}
-
 /* Heading hierarchy indentation along the left progress line */
 .avaya-toc-item.depth-0 a {
   padding-left: 0.75rem !important;
@@ -1090,32 +1074,4 @@ html[saved-theme="dark"] .center {
   padding-left: 2.75rem !important;
   font-size: 0.79rem !important;
   opacity: 0.75;
-}
-
-
-/* Match ToC card background lightness directly to the main .center card */
-@media (min-width: 1280px) {
-  .avaya-toc-details {
-    background-color: #ffffff !important;
-  }
-  [saved-theme="dark"] .avaya-toc-details {
-    background-color: #161618 !important;
-  }
-}
-
-
-/* Bind ToC accent and border directly to the main .center card's category theme */
-.avaya-toc-wrapper {
-  --toc-accent: var(--secondary) !important;
-}
-
-@media (min-width: 1280px) {
-  .avaya-toc-details {
-    background-color: var(--light) !important;
-    border: 1px solid color-mix(in srgb, var(--secondary) 28%, var(--lightgray)) !important;
-  }
-  [saved-theme="dark"] .avaya-toc-details {
-    background-color: #161618 !important;
-    border: 1px solid color-mix(in srgb, var(--secondary) 40%, #333333) !important;
-  }
 }
