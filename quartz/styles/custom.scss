@@ -1010,8 +1010,9 @@ html[saved-theme="dark"] .center {
   font-family: var(--headerFont);
   font-size: 0.78rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  text-transform: none;
+  letter-spacing: -0.03em;
+  font-size: 0.92rem;
   color: var(--toc-accent);
 }
 
