@@ -1,4 +1,4 @@
-*Sunday, 3rd November, 1992*
+*Sunday, 3rd November, 1991*
 *Entry 12*
 
 The Tuvayan boy came up to my home last night, and he asked me, in broken Northern Helsayan, where I was from.  My language of choice didn't seem to indicate my heritage, so I explained it to him: "I'm from Helsaya, outside of Erbach." But he pointed to my eyes with a small, jerking gesture. I clarified: "My father is Mayolic." I ask the boy the same question, but he doesn't know. I ask if he can read, but he doesn't understand the question, so I hand him a book and point to a sentence at random. Frankly, I felt guilty, because I had no idea what the book was about. The boy shook his head and did that thing where he stares into my face.
@@ -10,4 +10,4 @@ I prayed this morning, and was impressed to look for beauty. I believe Demei was
 While walking up to the Gazebo Thing, I was struck by the season: the hills had this gorgeous rusted color, and the dying grass had revealed the rocky outcroppings on the hill. The sun was still dim, but the soot had cleared up for noon and I could see far more than normal up at the top. The highway cut through the valley on the other side, crossing the pond. The gas station had collapsed in on itself (explaining the sound from last week) and a tree, although bare, was growing through the roof.
 I fell to the ground and praised Demei, for he had revealed the beauty I desired. At home, I lit a candle for Antonin and gave delivered the passing prayer. 
 
-I think the Gazebo Thing, Antonin, and the boy have made it clear to me that there's beauty here. At the end of time.
+I think the Gazebo Thing, Antonin, and the boy have made it clear to me that there's beauty here at the end of time. Demei has willed it that I go on, even if the world does not.
