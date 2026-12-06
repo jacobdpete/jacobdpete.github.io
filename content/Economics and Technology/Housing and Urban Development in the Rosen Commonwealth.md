@@ -32,8 +32,11 @@ All in all, it can take as little as four and a half months to construct a fairl
 # Zoning
 Districts and provincial governments have the final say over zoning in their jurisdictions, and so they often are directly involved in the planning, construction, and maintenance of housing projects. 
 # Mechanics
+
 ## Acquiring a home
+Rosens do not purchase homes. Instead, they enter several lotteries for units in an apartment building or single-family homes in a neighborhood. The speed of construction and near-constant demand for housing means lotteries happen quickly, usually once or twice a week. Rosens, in general, do not have to wait long to own a home, but individuals with very specific requirements may have to wait longer.
 ## Ownership
+Rosens own their homes and are permitted to do what they wish with their living spaces provided it doesn't conflict with residential by-laws or district laws. 
 ## Residential governance
 # Homelessness
 

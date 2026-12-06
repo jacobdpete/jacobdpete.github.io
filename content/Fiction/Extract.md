@@ -1,0 +1,13 @@
+*Sunday, 3rd November, 1992*
+*Entry 12*
+
+The Tuvayan boy came up to my home last night, and he asked me, in broken Northern Helsayan, where I was from.  My language of choice didn't seem to indicate my heritage, so I explained it to him: "I'm from Helsaya, outside of Erbach." But he pointed to my eyes with a small, jerking gesture. I clarified: "My father is Mayolic." I ask the boy the same question, but he doesn't know. I ask if he can read, but he doesn't understand the question, so I hand him a book and point to a sentence at random. Frankly, I felt guilty, because I had no idea what the book was about. The boy shook his head and did that thing where he stares into my face.
+He never looks me in the eye, but his head is always aimed right up at mine. And then his sad little eyes, with some kind of impossible intensity, bore through my head into the wall behind me.
+Regardless, I think the book ordeal offended him and he left. He'd been at my house for maybe five minutes, and we'd hardly spoken, but this eight-year-old boy just up and leaves into the hills and vanishes into the fog.
+
+It was a brisk morning, to say the least. Frost has started to build up on the windowpanes, or the ones that are still there, but it goes away by eight or nine in the morning. I can no longer find trees with leaves anymore. Even the fat oak by the drugstore has shed its coat. It made me think about Antonin, because this was the kind of botany shit he'd like.
+I prayed this morning, and was impressed to look for beauty. I believe Demei was using the pangs of loneliness from being away from Antonin to tell me to look for alternative sources of physical beauty. And so I looked around the house for something to place in the shrine, to please Demei and encourage him to remedy my loneliness, but I could find nothing, and so I left home and walked up the hill to the Gazebo Thing. 
+While walking up to the Gazebo Thing, I was struck by the season: the hills had this gorgeous rusted color, and the dying grass had revealed the rocky outcroppings on the hill. The sun was still dim, but the soot had cleared up for noon and I could see far more than normal up at the top. The highway cut through the valley on the other side, crossing the pond. The gas station had collapsed in on itself (explaining the sound from last week) and a tree, although bare, was growing through the roof.
+I fell to the ground and praised Demei, for he had revealed the beauty I desired. At home, I lit a candle for Antonin and gave delivered the passing prayer. 
+
+I think the Gazebo Thing, Antonin, and the boy have made it clear to me that there's beauty here. At the end of time.
