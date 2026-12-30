@@ -17,4 +17,6 @@ Joseph, giving up on the flour, looks down at Enna, still kneeling on the floor,
 Enna ignores the retort and gestures toward the shelter door into the overcast January sky.
 "So the community center."
 "Yup," Enna sighs, and gets back up.
-Joseph, after giving up on the flour, gives up on small talk too, and un-gives up on the flour. 
+Joseph, after giving up on the flour, gives up on small talk too, and goes back to the flour.
+
+In several trips, Joseph lugs the flour and various canned items to his home

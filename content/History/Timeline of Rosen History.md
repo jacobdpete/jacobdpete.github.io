@@ -54,5 +54,7 @@
 - **1893** Leon Podolak fails to win a third term; Vítor Maldonado de Assis, known as VMA, a prominent trade unionist and reformer, narrowly becomes president.
 - **1895** National Petrochemical becomes the largest company in the world by market capitalization; The same year, strike breakers attack Velese conservationists, resulting in the Assis administration investigating the company.
 - **1896** **National Petrochemical v. Rosen Republic:** National Petrochemical is ordered by the Department of Commerce to split up, it refuses; the courts rule in National's favor; inadvertently establishes corporate personhood.
-- **1897** Assis, in the last year of his term, creates a first-of-its-kind social security system for the Republic.
-- **1900** Over 
+- **1897** Assis, in the last year of his term, creates a first-of-its-kind social security system for the Republic. Lubomir Biela succeeds him. 
+- **1900:** **Long Depression:** Overproduction coupled with rapid inflation leads to a prolonged recession, only ending when National Petrochemical CEO Roman Stach personally loans money to several large banks.
+- **1903:** Biela passes the Agricultural Subsidies Act, a landmark piece of legislation that dramatically expanded subsidies for failing farms.
+- ****
